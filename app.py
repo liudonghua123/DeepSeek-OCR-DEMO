@@ -14,7 +14,7 @@ model = AutoModel.from_pretrained(
     trust_remote_code=True,
     use_safetensors=True,
 )
-model = model.eval().to(torch.bfloat16)
+model = model.eval().cuda().to(torch.bfloat16)
 
 
 @spaces.GPU
