@@ -137,7 +137,7 @@ with gr.Blocks(title="🐳DeepSeek-OCR🐳", theme=gr.themes.Soft()) as demo:
         
         **💡 How to use:**
         1.  **Upload an image** using the upload box.
-        2.  Select a **Model Size**. `Gundam` is recommended for most documents.
+        2.  Select a **Resolution**. `Gundam` is recommended for most documents.
         3.  Choose a **Task Type**:
             - **📝 Free OCR**: Extracts raw text from the image.
             - **📄 Convert to Markdown**: Converts the document into Markdown, preserving structure.
@@ -151,7 +151,7 @@ with gr.Blocks(title="🐳DeepSeek-OCR🐳", theme=gr.themes.Soft()) as demo:
     with gr.Row():
         with gr.Column(scale=1):
             image_input = gr.Image(type="pil", label="🖼️ Upload Image", sources=["upload", "clipboard"])
-            model_size = gr.Dropdown(choices=["Tiny", "Small", "Base", "Large", "Gundam (Recommended)"], value="Gundam (Recommended)", label="⚙️ Model Size")
+            model_size = gr.Dropdown(choices=["Tiny", "Small", "Base", "Large", "Gundam (Recommended)"], value="Gundam (Recommended)", label="⚙️ Resolution Size")
             task_type = gr.Dropdown(choices=["📝 Free OCR", "📄 Convert to Markdown", "📈 Parse Figure", "🔍 Locate Object by Reference"], value="📄 Convert to Markdown", label="🚀 Task Type")
             ref_text_input = gr.Textbox(label="📝 Reference Text (for Locate task)", placeholder="e.g., the teacher, 20-10, a red car...", visible=False)
             submit_btn = gr.Button("Process Image", variant="primary")
