@@ -175,11 +175,11 @@ with gr.Blocks(title="🐳DeepSeek-OCR🐳", theme=gr.themes.Soft()) as demo:
     # --- Example Images and Tasks ---
     gr.Examples(
         examples=[
-            ["./examples/doc_markdown.png", "Gundam (Recommended)", "📄 Convert to Markdown", ""],
-            ["./examples/chart.png", "Gundam (Recommended)", "📈 Parse Figure", ""],
-            ["./examples/teacher.png", "Base", "🔍 Locate Object by Reference", "the teacher"],
-            ["./examples/math_locate.png", "Small", "🔍 Locate Object by Reference", "11-2="],
-            ["./examples/receipt.jpg", "Base", "📝 Free OCR", ""],
+            ["doc_markdown.png", "Gundam (Recommended)", "📄 Convert to Markdown", ""],
+            ["chart.png", "Gundam (Recommended)", "📈 Parse Figure", ""],
+            ["teacher.jpg", "Base", "🔍 Locate Object by Reference", "the teacher"],
+            ["math_locate.jpg", "Small", "🔍 Locate Object by Reference", "20-10"],
+            ["receipt.jpg", "Base", "📝 Free OCR", ""],
         ],
         inputs=[image_input, model_size, task_type, ref_text_input],
         outputs=[output_text, output_image],
