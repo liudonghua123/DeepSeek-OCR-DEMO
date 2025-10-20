@@ -133,8 +133,7 @@ with gr.Blocks(title="🐳DeepSeek-OCR🐳", theme=gr.themes.Soft()) as demo:
     gr.Markdown(
         """
         # 🐳 Full Demo of DeepSeek-OCR 🐳
-        Upload an image to explore the document recognition and understanding capabilities of DeepSeek-OCR.
-        
+
         **💡 How to use:**
         1.  **Upload an image** using the upload box.
         2.  Select a **Resolution**. `Gundam` is recommended for most documents.
@@ -143,8 +142,6 @@ with gr.Blocks(title="🐳DeepSeek-OCR🐳", theme=gr.themes.Soft()) as demo:
             - **📄 Convert to Markdown**: Converts the document into Markdown, preserving structure.
             - **📈 Parse Figure**: Extracts structured data from charts and figures.
             - **🔍 Locate Object by Reference**: Finds a specific object/text.
-        
-        **⭐️ New Feature**: For **ALL** tasks, if the model detects page elements (text blocks, tables, titles, etc.), it will now draw **red bounding boxes** for them on the result image!
         """
     )
 
