@@ -1,6 +1,6 @@
 ---
 title: DeepSeek OCR Demo
-emoji: 🐳
+emoji: 🆘
 colorFrom: purple
 colorTo: red
 sdk: gradio
