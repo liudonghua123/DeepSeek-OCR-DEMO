@@ -142,6 +142,7 @@ with gr.Blocks(title="🐳DeepSeek-OCR🐳", theme=gr.themes.Soft()) as demo:
             - **📄 Convert to Markdown**: Converts the document into Markdown, preserving structure.
             - **📈 Parse Figure**: Extracts structured data from charts and figures.
             - **🔍 Locate Object by Reference**: Finds a specific object/text.
+        4. If this helpful, please give it a like! 🙏 ❤️
         """
     )
 
